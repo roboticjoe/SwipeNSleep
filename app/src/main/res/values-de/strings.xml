@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwipeNSleep</string>
+    <string name="service_label">SwipeNSleep Tastendienst</string>
+    <string name="service_desc">Fängt die Tasten der Bluetooth-Fernbedienung ab, um in TikTok/YouTube zu swipen und das Handy stummzuschalten, wenn du einschläfst.</string>
+
+    <!-- MainActivity -->
+    <string name="title">SwipeNSleep 😴</string>
+    <string name="btn_accessibility">1. Bedienungshilfen öffnen (Dienst aktivieren)</string>
+    <string name="btn_learn">2. Swipe-Taste anlernen</string>
+    <string name="hint_usage">💡 Bedienung:\nKurz drücken = nächstes Video (hoch swipen)\nLange gedrückt halten (ca. ½ Sek.) = vorheriges Video (runter swipen)</string>
+    <string name="label_timeout">Stumm nach (Sekunden ohne Swipe):</string>
+    <string name="chk_lock">Zusätzlich Bildschirm sperren</string>
+    <string name="btn_sleep">3. Einschlaf-Modus starten / stoppen</string>
+
+    <string name="status_service_on">✅ Dienst läuft</string>
+    <string name="status_service_off">❌ Dienst nicht aktiv (Bedienungshilfen)</string>
+    <string name="status_key_set">✅ Swipe-Taste: KeyCode %1$d</string>
+    <string name="status_key_missing">❌ Swipe-Taste noch nicht angelernt</string>
+    <string name="status_device_ok">✅ Fernbedienung erkannt</string>
+    <string name="status_device_missing">⚠️ Kein Gerät gespeichert – Taste neu anlernen</string>
+    <string name="status_sleep_active">😴 Einschlaf-Modus AKTIV</string>
+
+    <string name="learn_prompt">Drücke jetzt die Swipe-Taste auf der FERNBEDIENUNG (nicht am Handy!) …</string>
+    <string name="learn_saved">Swipe-Taste gespeichert (KeyCode %1$d)</string>
+    <string name="toast_service_missing">Bitte zuerst den SwipeNSleep-Dienst in den Bedienungshilfen aktivieren.</string>
+
+    <!-- Service -->
+    <string name="toast_sleep_on">Einschlaf-Modus aktiv</string>
+    <string name="toast_sleep_off">Einschlaf-Modus aus</string>
+    <string name="toast_disabled">SwipeNSleep ausgeschaltet</string>
+
+    <!-- Benachrichtigung -->
+    <string name="notif_channel_name">SwipeNSleep-Status</string>
+    <string name="notif_title">SwipeNSleep</string>
+    <string name="notif_text_active">Fernbedienung aktiv</string>
+    <string name="notif_text_sleep">Einschlaf-Modus läuft – ohne Swipes wird das Handy stummgeschaltet</string>
+    <string name="notif_action_stop_sleep">Einschlaf-Modus stoppen</string>
+    <string name="notif_action_disable">Ausschalten</string>
+
+    <!-- Erklärungsdialog Bedienungshilfen (Pflicht für Google Play) -->
+    <string name="disclosure_title">Bedienungshilfen-Berechtigung</string>
+    <string name="disclosure_text">SwipeNSleep nutzt den Android-Bedienungshilfen-Dienst, um:\n\n• Tastendrücke deiner Bluetooth-Fernbedienung zu erkennen\n• Wischgesten in Video-Apps für dich auszuführen\n\nDas erleichtert die Bedienung von Video-Apps, z.B. für Menschen mit eingeschränkter Handbeweglichkeit oder im Liegen. SwipeNSleep liest keine Bildschirminhalte und sammelt oder teilt keine persönlichen Daten.\n\nAktiviere auf der nächsten Seite bitte den "SwipeNSleep Tastendienst".</string>
+    <string name="disclosure_ok">Weiter</string>
+    <string name="disclosure_cancel">Abbrechen</string>
+</resources>

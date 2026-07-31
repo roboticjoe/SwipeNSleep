@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwipeNSleep</string>
+    <string name="service_label">SwipeNSleep key service</string>
+    <string name="service_desc">Intercepts the buttons of your Bluetooth remote to swipe in TikTok/YouTube and mute the phone when you fall asleep.</string>
+
+    <!-- MainActivity -->
+    <string name="title">SwipeNSleep 😴</string>
+    <string name="btn_accessibility">1. Open accessibility settings (enable service)</string>
+    <string name="btn_learn">2. Learn swipe button</string>
+    <string name="hint_usage">💡 How to use:\nShort press = next video (swipe up)\nPress and hold (approx. ½ sec.) = previous video (swipe down)</string>
+    <string name="label_timeout">Mute after (seconds without a swipe):</string>
+    <string name="chk_lock">Also lock the screen</string>
+    <string name="btn_sleep">3. Start / stop sleep mode</string>
+
+    <string name="status_service_on">✅ Service running</string>
+    <string name="status_service_off">❌ Service not active (accessibility settings)</string>
+    <string name="status_key_set">✅ Swipe button: key code %1$d</string>
+    <string name="status_key_missing">❌ Swipe button not learned yet</string>
+    <string name="status_device_ok">✅ Remote recognized</string>
+    <string name="status_device_missing">⚠️ No device saved – learn the button again</string>
+    <string name="status_sleep_active">😴 Sleep mode ACTIVE</string>
+
+    <string name="learn_prompt">Now press the swipe button on the REMOTE (not on the phone!) …</string>
+    <string name="learn_saved">Swipe button saved (key code %1$d)</string>
+    <string name="toast_service_missing">Please enable the SwipeNSleep service in the accessibility settings first.</string>
+
+    <!-- Service -->
+    <string name="toast_sleep_on">Sleep mode active</string>
+    <string name="toast_sleep_off">Sleep mode off</string>
+    <string name="toast_disabled">SwipeNSleep turned off</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">SwipeNSleep status</string>
+    <string name="notif_title">SwipeNSleep</string>
+    <string name="notif_text_active">Remote control active</string>
+    <string name="notif_text_sleep">Sleep mode running – the phone will mute if you stop swiping</string>
+    <string name="notif_action_stop_sleep">Stop sleep mode</string>
+    <string name="notif_action_disable">Turn off</string>
+
+    <!-- Accessibility disclosure dialog (required for Google Play) -->
+    <string name="disclosure_title">Accessibility permission</string>
+    <string name="disclosure_text">SwipeNSleep uses the Android accessibility service to:\n\n• detect button presses of your Bluetooth remote\n• perform swipe gestures in video apps for you\n\nThis makes video apps easier to control, e.g. for people with limited hand mobility or while lying down. SwipeNSleep does not read screen content and does not collect or share any personal data.\n\nOn the next screen, please enable the "SwipeNSleep key service".</string>
+    <string name="disclosure_ok">Continue</string>
+    <string name="disclosure_cancel">Cancel</string>
+</resources>
